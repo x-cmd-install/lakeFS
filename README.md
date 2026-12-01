@@ -14,13 +14,13 @@ x install lakeFS
 
 ## Code insight
 
-Total: **323,617** lines of code across **1484** files in the top 5 languages.
+Total: **323,837** lines of code across **1484** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 150,499 | 10,241 | 22,242 | 766 |
+| Go | 150,653 | 10,261 | 22,242 | 766 |
 | Java | 51,141 | 28,131 | 12,036 | 326 |
-| Python | 41,800 | 2,222 | 6,910 | 316 |
+| Python | 41,866 | 2,222 | 6,919 | 316 |
 | Yaml | 19,191 | 5 | 249 | 70 |
 | Json | 15,724 | 0 | 0 | 6 |
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.88.0` (2026-10-01)
-- **Last commit**: 2026-11-26
+- **Last commit**: 2026-11-30
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 5,594 · **Forks**: 497 · **Open issues**: 3,996 · **Contributors**: 123
+- **Stars**: 5,594 · **Forks**: 497 · **Open issues**: 3,999 · **Contributors**: 123
 
 ## Totals (cumulative)
 
-- **Releases**: 252 · **Merged PRs**: 5472 · **Open PRs**: 102 · **Closed issues**: 3642 · **Open issues**: 354 · **Commits**: 6585
+- **Releases**: 252 · **Merged PRs**: 5474 · **Open PRs**: 101 · **Closed issues**: 3645 · **Open issues**: 354 · **Commits**: 6587
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 12 | 14 | 1 | 5 | 12 |
-| last60d | 2026-10-01 | 1 | 15 | 21 | 7 | 25 | 16 |
-| 90d | 2026-09-01 | 2 | 22 | 25 | 11 | 25 | 26 |
-| last180d | 2026-06-03 | 8 | 52 | 45 | 25 | 31 | 55 |
-| 360d | 2025-12-05 | 20 | 395 | 74 | 150 | 63 | 393 |
-| last720d | 2024-12-10 | 59 | 1096 | 96 | 511 | 140 | 1105 |
+| 30d | 2026-11-01 | 0 | 13 | 10 | 3 | 6 | 14 |
+| last60d | 2026-10-02 | 0 | 17 | 20 | 10 | 25 | 18 |
+| 90d | 2026-09-02 | 2 | 24 | 24 | 14 | 25 | 28 |
+| last180d | 2026-06-04 | 8 | 54 | 44 | 28 | 31 | 57 |
+| 360d | 2025-12-06 | 20 | 397 | 73 | 153 | 63 | 395 |
+| last720d | 2024-12-11 | 58 | 1096 | 95 | 514 | 140 | 1103 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for lakeFS lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:00:39Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:33:38Z._
