@@ -30,8 +30,8 @@ x install lakeFS
 
 评分最低的几项:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## 源代码
@@ -43,27 +43,27 @@ x install lakeFS
 ## 发布
 
 - **最新版本**: `v1.88.0` (2026-10-01)
-- **最近提交**: 2026-11-30
+- **最近提交**: 2026-12-02
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 5,594 · **Fork**: 497 · **开放 issue**: 3,999 · **贡献者**: 123
+- **Star**: 5,597 · **Fork**: 499 · **开放 issue**: 3,999 · **贡献者**: 123
 
 ## 累计统计
 
-- **发布数**: 252 · **已合并 PR**: 5474 · **开放 PR**: 101 · **已关闭 issue**: 3645 · **开放 issue**: 354 · **提交数**: 6587
+- **发布数**: 252 · **已合并 PR**: 5475 · **开放 PR**: 102 · **已关闭 issue**: 3644 · **开放 issue**: 355 · **提交数**: 6588
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 13 | 10 | 3 | 6 | 14 |
-| last60d | 2026-10-02 | 0 | 17 | 20 | 10 | 25 | 18 |
-| 90d | 2026-09-02 | 2 | 24 | 24 | 14 | 25 | 28 |
-| last180d | 2026-06-04 | 8 | 54 | 44 | 28 | 31 | 57 |
-| 360d | 2025-12-06 | 20 | 397 | 73 | 153 | 63 | 395 |
-| last720d | 2024-12-11 | 58 | 1096 | 95 | 514 | 140 | 1103 |
+| 30d | 2026-11-02 | 0 | 13 | 11 | 2 | 7 | 15 |
+| last60d | 2026-10-03 | 0 | 18 | 21 | 9 | 26 | 19 |
+| 90d | 2026-09-03 | 2 | 25 | 24 | 9 | 26 | 29 |
+| last180d | 2026-06-05 | 8 | 55 | 45 | 27 | 32 | 58 |
+| 360d | 2025-12-07 | 20 | 398 | 74 | 152 | 63 | 396 |
+| last720d | 2024-12-12 | 58 | 1096 | 96 | 512 | 141 | 1103 |
 
 ## Release 资产
 
@@ -86,4 +86,4 @@ lakeFS 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261201.yml` · 2026-12-01T16:33:39Z._
+_数据快照: `data/card/261202.yml` · 2026-12-02T23:47:18Z._

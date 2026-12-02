@@ -30,8 +30,8 @@ Overall score: **6.8 / 10**
 
 Lowest-scoring checks:
 
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 - **Signed-Releases** (0/10) — Project has not signed or included provenance with any releases.
 
 ## Source
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.88.0` (2026-10-01)
-- **Last commit**: 2026-11-30
+- **Last commit**: 2026-12-02
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 5,594 · **Forks**: 497 · **Open issues**: 3,999 · **Contributors**: 123
+- **Stars**: 5,597 · **Forks**: 499 · **Open issues**: 3,999 · **Contributors**: 123
 
 ## Totals (cumulative)
 
-- **Releases**: 252 · **Merged PRs**: 5474 · **Open PRs**: 101 · **Closed issues**: 3645 · **Open issues**: 354 · **Commits**: 6587
+- **Releases**: 252 · **Merged PRs**: 5475 · **Open PRs**: 102 · **Closed issues**: 3644 · **Open issues**: 355 · **Commits**: 6588
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 0 | 13 | 10 | 3 | 6 | 14 |
-| last60d | 2026-10-02 | 0 | 17 | 20 | 10 | 25 | 18 |
-| 90d | 2026-09-02 | 2 | 24 | 24 | 14 | 25 | 28 |
-| last180d | 2026-06-04 | 8 | 54 | 44 | 28 | 31 | 57 |
-| 360d | 2025-12-06 | 20 | 397 | 73 | 153 | 63 | 395 |
-| last720d | 2024-12-11 | 58 | 1096 | 95 | 514 | 140 | 1103 |
+| 30d | 2026-11-02 | 0 | 13 | 11 | 2 | 7 | 15 |
+| last60d | 2026-10-03 | 0 | 18 | 21 | 9 | 26 | 19 |
+| 90d | 2026-09-03 | 2 | 25 | 24 | 9 | 26 | 29 |
+| last180d | 2026-06-05 | 8 | 55 | 45 | 27 | 32 | 58 |
+| 360d | 2025-12-07 | 20 | 398 | 74 | 152 | 63 | 396 |
+| last720d | 2024-12-12 | 58 | 1096 | 96 | 512 | 141 | 1103 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for lakeFS lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T16:33:38Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T23:47:16Z._
