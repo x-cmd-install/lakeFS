@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,605 · **Forks**: 500 · **Open issues**: 4,000 · **Contributors**: 124
+- **Stars**: 5,605 · **Forks**: 501 · **Open issues**: 4,000 · **Contributors**: 124
 
 ## Totals (cumulative)
 
-- **Releases**: 252 · **Merged PRs**: 5476 · **Open PRs**: 101 · **Closed issues**: 3645 · **Open issues**: 355 · **Commits**: 6589
+- **Releases**: 252 · **Merged PRs**: 5476 · **Open PRs**: 102 · **Closed issues**: 3645 · **Open issues**: 355 · **Commits**: 6589
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 12 | 10 | 3 | 7 | 12 |
-| last60d | 2026-10-09 | 0 | 18 | 20 | 9 | 26 | 19 |
-| 90d | 2026-09-09 | 2 | 26 | 24 | 10 | 26 | 30 |
-| last180d | 2026-06-11 | 8 | 56 | 42 | 28 | 31 | 58 |
-| 360d | 2025-12-13 | 20 | 381 | 73 | 146 | 63 | 371 |
-| last720d | 2024-12-18 | 58 | 1090 | 95 | 509 | 140 | 1101 |
+| 30d | 2026-11-09 | 0 | 11 | 11 | 3 | 7 | 12 |
+| last60d | 2026-10-10 | 0 | 18 | 21 | 9 | 26 | 19 |
+| 90d | 2026-09-10 | 2 | 26 | 25 | 10 | 26 | 30 |
+| last180d | 2026-06-12 | 8 | 55 | 43 | 28 | 31 | 58 |
+| 360d | 2025-12-14 | 20 | 380 | 73 | 145 | 63 | 371 |
+| last720d | 2024-12-19 | 57 | 1090 | 96 | 509 | 137 | 1097 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for lakeFS lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T12:49:07Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:26:26Z._
