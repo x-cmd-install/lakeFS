@@ -48,7 +48,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 5,625 · **Forks**: 503 · **Open issues**: 4,001 · **Contributors**: 123
+- **Stars**: 5,626 · **Forks**: 503 · **Open issues**: 4,001 · **Contributors**: 123
 
 ## Totals (cumulative)
 
@@ -58,12 +58,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-21 | 1 | 10 | 9 | 1 | 7 | 13 |
-| last60d | 2026-10-22 | 1 | 24 | 20 | 9 | 24 | 28 |
-| 90d | 2026-09-22 | 3 | 28 | 25 | 10 | 27 | 34 |
-| last180d | 2026-06-24 | 8 | 55 | 41 | 22 | 30 | 61 |
-| 360d | 2025-12-26 | 17 | 323 | 74 | 120 | 61 | 323 |
-| last720d | 2024-12-31 | 57 | 1090 | 99 | 506 | 138 | 1097 |
+| 30d | 2026-11-22 | 1 | 10 | 9 | 1 | 7 | 13 |
+| last60d | 2026-10-23 | 1 | 24 | 19 | 8 | 24 | 28 |
+| 90d | 2026-09-23 | 2 | 27 | 25 | 10 | 27 | 34 |
+| last180d | 2026-06-25 | 8 | 55 | 41 | 22 | 30 | 61 |
+| 360d | 2025-12-27 | 17 | 321 | 74 | 119 | 61 | 323 |
+| last720d | 2025-01-01 | 57 | 1089 | 99 | 505 | 138 | 1096 |
 
 ## Release assets
 
@@ -86,4 +86,4 @@ Install metadata for lakeFS lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261221.yml` · 2026-12-21T06:07:21Z._
+_Snapshot: `data/card/261222.yml` · 2026-12-22T06:58:25Z._
