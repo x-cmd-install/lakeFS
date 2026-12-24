@@ -14,11 +14,11 @@ x install lakeFS
 
 ## Code insight
 
-Total: **324,021** lines of code across **1484** files in the top 5 languages.
+Total: **324,061** lines of code across **1488** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 150,836 | 10,280 | 22,254 | 766 |
+| Go | 150,876 | 10,305 | 22,261 | 770 |
 | Java | 51,141 | 28,131 | 12,036 | 326 |
 | Python | 41,866 | 2,222 | 6,919 | 316 |
 | Yaml | 19,191 | 5 | 249 | 70 |
@@ -42,8 +42,8 @@ Lowest-scoring checks:
 
 ## Release
 
-- **Latest**: `v1.89.0` (2026-12-15)
-- **Last commit**: 2026-12-16
+- **Latest**: `v1.89.1` (2026-12-23)
+- **Last commit**: 2026-12-23
 - **Assets in release**: 7
 
 ## Popularity
@@ -52,30 +52,30 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 253 · **Merged PRs**: 5482 · **Open PRs**: 106 · **Closed issues**: 3646 · **Open issues**: 356 · **Commits**: 6598
+- **Releases**: 254 · **Merged PRs**: 5484 · **Open PRs**: 106 · **Closed issues**: 3646 · **Open issues**: 356 · **Commits**: 6601
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 1 | 10 | 9 | 1 | 8 | 13 |
-| last60d | 2026-10-24 | 1 | 24 | 20 | 8 | 25 | 28 |
-| 90d | 2026-09-24 | 2 | 27 | 26 | 10 | 28 | 34 |
-| last180d | 2026-06-26 | 8 | 55 | 42 | 22 | 31 | 61 |
-| 360d | 2025-12-28 | 17 | 321 | 75 | 118 | 62 | 323 |
-| last720d | 2025-01-02 | 57 | 1085 | 100 | 505 | 139 | 1095 |
+| 30d | 2026-11-24 | 2 | 11 | 9 | 1 | 8 | 16 |
+| last60d | 2026-10-25 | 2 | 26 | 20 | 8 | 25 | 31 |
+| 90d | 2026-09-25 | 3 | 29 | 26 | 10 | 28 | 37 |
+| last180d | 2026-06-27 | 9 | 57 | 42 | 22 | 31 | 64 |
+| 360d | 2025-12-29 | 18 | 316 | 75 | 116 | 62 | 326 |
+| last720d | 2025-01-03 | 57 | 1084 | 100 | 503 | 139 | 1096 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [checksums.txt](https://github.com/treeverse/lakeFS/releases/download/v1.89.0/checksums.txt) | 1.1 KiB | `other` |
-| [lakeFS_1.89.0_Darwin_arm64.tar.gz](https://github.com/treeverse/lakeFS/releases/download/v1.89.0/lakeFS_1.89.0_Darwin_arm64.tar.gz) | 58.7 MiB | `native/darwin/arm64` |
-| [lakeFS_1.89.0_Darwin_x86_64.tar.gz](https://github.com/treeverse/lakeFS/releases/download/v1.89.0/lakeFS_1.89.0_Darwin_x86_64.tar.gz) | 61.6 MiB | `native/darwin/x64` |
-| [lakeFS_1.89.0_Linux_arm64.tar.gz](https://github.com/treeverse/lakeFS/releases/download/v1.89.0/lakeFS_1.89.0_Linux_arm64.tar.gz) | 55.8 MiB | `native/linux/arm64` |
-| [lakeFS_1.89.0_Linux_x86_64.tar.gz](https://github.com/treeverse/lakeFS/releases/download/v1.89.0/lakeFS_1.89.0_Linux_x86_64.tar.gz) | 60.3 MiB | `native/linux/x64` |
-| [lakeFS_1.89.0_Windows_arm64.zip](https://github.com/treeverse/lakeFS/releases/download/v1.89.0/lakeFS_1.89.0_Windows_arm64.zip) | 56.1 MiB | `native/win/arm64` |
-| [lakeFS_1.89.0_Windows_x86_64.zip](https://github.com/treeverse/lakeFS/releases/download/v1.89.0/lakeFS_1.89.0_Windows_x86_64.zip) | 61.5 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/treeverse/lakeFS/releases/download/v1.89.1/checksums.txt) | 1.1 KiB | `other` |
+| [lakeFS_1.89.1_Darwin_arm64.tar.gz](https://github.com/treeverse/lakeFS/releases/download/v1.89.1/lakeFS_1.89.1_Darwin_arm64.tar.gz) | 58.7 MiB | `native/darwin/arm64` |
+| [lakeFS_1.89.1_Darwin_x86_64.tar.gz](https://github.com/treeverse/lakeFS/releases/download/v1.89.1/lakeFS_1.89.1_Darwin_x86_64.tar.gz) | 61.7 MiB | `native/darwin/x64` |
+| [lakeFS_1.89.1_Linux_arm64.tar.gz](https://github.com/treeverse/lakeFS/releases/download/v1.89.1/lakeFS_1.89.1_Linux_arm64.tar.gz) | 55.9 MiB | `native/linux/arm64` |
+| [lakeFS_1.89.1_Linux_x86_64.tar.gz](https://github.com/treeverse/lakeFS/releases/download/v1.89.1/lakeFS_1.89.1_Linux_x86_64.tar.gz) | 60.4 MiB | `native/linux/x64` |
+| [lakeFS_1.89.1_Windows_arm64.zip](https://github.com/treeverse/lakeFS/releases/download/v1.89.1/lakeFS_1.89.1_Windows_arm64.zip) | 56.1 MiB | `native/win/arm64` |
+| [lakeFS_1.89.1_Windows_x86_64.zip](https://github.com/treeverse/lakeFS/releases/download/v1.89.1/lakeFS_1.89.1_Windows_x86_64.zip) | 61.5 MiB | `native/win/x64` |
 
 ## Improve this data
 
@@ -86,4 +86,4 @@ Install metadata for lakeFS lives in the [x-cmd/install](https://github.com/x-cm
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:30:51Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:37:31Z._
